@@ -1,0 +1,4 @@
+# 不要提交（Git 協作規範）
+.env
+node_modules/
+.DS_Store
